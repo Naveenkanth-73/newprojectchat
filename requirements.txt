@@ -1,0 +1,10 @@
+streamlit
+ollama
+chromadb
+pymupdf
+python-docx
+openpyxl
+python-pptx
+pandas
+beautifulsoup4
+lxml

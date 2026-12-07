@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+database/
+documents/*
+!documents/.gitkeep
+offline_wheels/
+.env
+.streamlit/secrets.toml
